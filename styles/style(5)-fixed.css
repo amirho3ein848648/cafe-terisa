@@ -1,0 +1,301 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  user-select: none;
+}
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+/* header */
+.part-1 {
+  background: url(../images/ui-reference-full.jpg) no-repeat center center;
+  background-size: cover;
+
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  display: block;
+  margin-left: 70px;
+  margin-right: auto;
+}
+.links {
+  display: flex;
+  gap: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.header-links {
+  color: white;
+  padding: 7px 10px;
+  display: inline-block;
+}
+.header-links:first-child {
+  color: black;
+  background-color: rgb(190, 137, 76);
+  border-radius: 20px;
+  padding: 7px 10px;
+}
+.search-logo {
+  color: white;
+  margin-left: auto;
+  margin-right: 25px;
+}
+
+.order-btn {
+  border: none;
+  border: 2px solid rgb(190, 137, 76);
+  border-radius: 20px;
+  padding: 10px;
+  background-color: black;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  margin-right: 100px;
+  margin-left: auto;
+}
+.order-btn:hover {
+  transform: scale(1.1);
+}
+/* paragraphes */
+.p-1 {
+  letter-spacing: 4px;
+ word-spacing: 7px;  
+  color: rgb(190, 137, 76);
+  padding: 15px 10px;
+  margin: 15px 87px 5px;
+}
+.p-2 {
+  font-size: 48px;
+  width: 40%;
+  color: white;
+  margin: 5px 87px 15px;
+}
+.name-cafe {
+  color: rgb(190, 137, 76);
+}
+.p-3 {
+  color: rgb(211, 211, 211);
+  margin: 15px 87px;
+}
+.View-btn {
+  background-color: rgb(190, 137, 76);
+  border-radius: 20px;
+  padding: 10px;
+  margin-left: 87px;
+  cursor: pointer;
+  
+  margin-bottom: 28px;
+  margin-top: 71px;
+  border: none;
+  transition: transform 0.3s ease;
+}
+.View-btn:hover {
+  transform: translateX(10px);
+}
+/* main part head */
+.main-head-s {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0;
+  padding: 0 87px;
+  font-size: 34px;
+  margin: 0px 0px 10px;
+}
+.see-menu-btn {
+  background-color: black;
+  color: white;
+  border: none;
+  border: 2px solid rgb(190, 137, 76);
+  border-radius: 25px;
+  padding: 10px;
+  flex-shrink: 0;
+  align-self: center;
+}
+/* main */
+.main {
+  background: url(../images/reference-full-last.png) no-repeat;
+  background-size: 100% 100%;
+  overflow: visible;
+}
+.img-s {
+  justify-content: space-around;
+  display: flex;
+}
+.main-head {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 0 0 15px;
+  color: white;
+}
+
+.main-head::before {
+  content: "";
+  width: 56px;
+  height: 2px;
+  background-color: rgb(190, 137, 76);
+}
+.ice-coffee {
+  background: url(../images/iced-coffee+.png);
+  width: 455px;
+  height: 170px;
+  border-radius: 15px;
+}
+.cappuccino {
+  background: no-repeat url(../images/cappuccino-+.png);
+
+  width: 444px;
+  height: 170px;
+  border-radius: 15px;
+}
+
+.latte {
+  background: no-repeat url(../images/matcha-latte+.png);
+  width: 455px;
+  height: 170px;
+
+  border-radius: 15px;
+}
+.ice-coffee,
+.latte,
+.cappuccino {
+  text-align: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+}
+.m-p {
+  margin-top: 24px;
+  margin-left: 125px;
+}
+.price {
+  font-size: 34px;
+  margin: 10px auto;
+  margin-left: 110px;
+  color: rgb(190, 137, 76);
+}
+.info {
+  margin-left: 120px;
+  font-size: 17px;
+  color: rgb(195, 195, 195);
+}
+.info-1 {
+  max-width: 160px;
+  margin-left: 210px;
+}
+.info-3 {
+  max-width: 170px;
+  margin-left: 210px;
+}
+/* last img of main part  */
+.main-s {
+  display: flex;
+  justify-content: left;
+  align-items: flex-start;
+  min-height: 260px;
+}
+.last-img {
+  display: block;
+  width: 580px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+
+  margin: 20px 87px;
+}
+.about-us-p {
+  margin: 20px 0px;
+}
+.about-us-title {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: rgb(190, 137, 76);
+  font-size: 22px;
+}
+.about-us-title::after {
+  content: "";
+  width: 56px;
+  height: 2px;
+  background-color: rgb(190, 137, 76);
+}
+.second-title-about-us {
+  font-size: 38px;
+  margin: 10px 0px;
+  color: white;
+}
+.about-us-coffee {
+  color: rgb(190, 137, 76);
+}
+.last-p-about-us {
+  font-size: 18px;
+  color: rgb(180, 179, 179);
+  max-width: 360px;
+}
+.last-btn {
+  margin: 20px 0px;
+  padding: 10px;
+  background-color: rgb(190, 137, 76);
+  border: none;
+  border-radius: 20px;
+}
+/* footer */
+.footer {
+  display: flex;
+  align-items: center;
+  background-color: rgb(14, 13, 13);
+  padding: 0px;
+}
+.footer-div-img {
+  flex: 0 0 24.7%;
+  padding-left: 85px;
+}
+.footer-links,
+.footer-icons {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* centers links/icons between the two yellow lines */
+  height: 42px; /* height of the yellow lines */
+  border-left: 2px solid rgb(190, 137, 76);
+}
+.footer-links {
+  flex: 0 0 31.3%;
+}
+.footer-icons {
+  flex: 0 0 21.5%;
+}
+.footer-a-links {
+  display: block;
+  padding: 0px 26px;
+  margin: 0;
+  color: rgb(225, 225, 225);
+}
+.footer-a-iccons {
+  display: block;
+  padding: 0px 13px;
+  margin: 0;
+  color: rgb(219, 219, 219);
+}
+.copy-right-div {
+  flex: 1;
+  text-align: right;
+  padding-right: 87px;
+}
+.copy {
+  color: rgb(146, 146, 146);
+}
